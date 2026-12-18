@@ -2,7 +2,7 @@
 
 With 3 years of experience, I turn raw data and AI ideas into deployed, production-ready systems — from LLM-powered chatbots and RAG pipelines to real-time computer vision on edge devices. Peer-reviewed contributor to medical AI research (Scientific Reports, Nature).
 
-📄 First-author, [*Engineering Science and Technology, an International Journal* (Elsevier), 2026](10.1016/j.jestch.2026.102597) - Boundary aware knowledge distillation for lightweight dermoscopy segmentation
+📄 First-author, [*Engineering Science and Technology, an International Journal* (Elsevier), 2026]([10.1016/j.jestch.2026.102597](https://linkinghub.elsevier.com/retrieve/pii/S221509862600323X)) - Boundary aware knowledge distillation for lightweight dermoscopy segmentation
 
 📄 Co-author, [*Scientific Reports* (Nature), 2025](https://doi.org/10.1038/s41598-025-97803-9) — Tuberculosis detection using few-shot learning
 
