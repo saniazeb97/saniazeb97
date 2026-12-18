@@ -1,6 +1,6 @@
 # Sania Zeb - Artificial Intelligence Engineer
 
-With 3 years of experience, I turn raw data and AI ideas into deployed, production-ready systems — from LLM-powered chatbots and RAG pipelines to real-time computer vision on edge devices. Peer-reviewed contributor to medical AI research (Scientific Reports, Nature).
+With 3 years of experience, I turn raw data and AI ideas into deployed, production-ready systems — from LLM-powered chatbots and RAG pipelines to real-time computer vision on edge devices. Peer-reviewed contributor to medical AI research.
 
 📄 First-author, [*Engineering Science and Technology, an International Journal* (Elsevier), 2026](https://linkinghub.elsevier.com/retrieve/pii/S221509862600323X) - Boundary aware knowledge distillation for lightweight dermoscopy segmentation
 
